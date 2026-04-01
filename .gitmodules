@@ -1,0 +1,6 @@
+[submodule "traccar-web"]
+	path = traccar-web
+	url = https://github.com/gunawanwilljkt/traccar-web.git
+[submodule "traccar"]
+	path = traccar
+	url = https://github.com/gunawanwilljkt/traccar.git
